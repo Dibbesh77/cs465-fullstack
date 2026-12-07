@@ -21,3 +21,9 @@ npm-debug.log*
 
 # Miscellaneous
 coverage/
+
+# Angular dependencies and build output
+app_admin/node_modules/
+app_admin/dist/
+app_admin/.angular/
+.DS_Store

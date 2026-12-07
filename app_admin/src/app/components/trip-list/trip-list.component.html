@@ -1,0 +1,14 @@
+<div class="container mt-4">
+  <h2>Travlr Getaways — Trip Management</h2>
+  <p class="text-muted">Manage available trips</p>
+
+  <div *ngIf="errorMessage" class="alert alert-danger">
+    {{ errorMessage }}
+  </div>
+
+  <div class="row">
+    <div class="col-md-4 mb-4" *ngFor="let trip of trips">
+      <app-trip-card [trip]="trip"></app-trip-card>
+    </div>
+  </div>
+</div>

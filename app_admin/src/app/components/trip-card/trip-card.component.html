@@ -1,0 +1,24 @@
+<div class="card h-100 shadow-sm">
+  <img
+    [src]="trip.image"
+    [alt]="trip.name"
+    class="card-img-top"
+    style="height: 200px; object-fit: cover;"
+  >
+
+  <div class="card-body">
+    <h5 class="card-title">{{ trip.name }}</h5>
+
+    <p class="card-text">{{ trip.description }}</p>
+
+    <p><strong>Trip Code:</strong> {{ trip.code }}</p>
+    <p><strong>Duration:</strong> {{ trip.length }}</p>
+    <p><strong>Resort:</strong> {{ trip.resort }}</p>
+    <p><strong>Price:</strong> {{ trip.perPerson }}</p>
+  </div>
+
+    <a class="btn btn-primary mt-2"
+       [routerLink]="['/edit-trip', trip.code]">
+      Edit Trip
+    </a>
+</div>

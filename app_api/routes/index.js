@@ -8,4 +8,15 @@ router.get('/trips', tripsController.tripsList);
 // Retrieve one trip by its code
 router.get('/trips/:tripCode', tripsController.tripsFindByCode);
 
+
+// Add a new trip
+router.post('/trips', tripsController.tripsAddTrip);
+
+
+// Update an existing trip
+router.put('/trips/:tripCode', tripsController.tripsUpdateTrip);
+
+// Delete an existing trip
+router.delete('/trips/:tripCode', tripsController.tripsDeleteTrip);
+
 module.exports = router;
